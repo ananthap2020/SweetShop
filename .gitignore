@@ -1,0 +1,14 @@
+# Java
+target/
+*.class
+
+# Node
+node_modules/
+build/
+dist/
+
+# Env
+.env
+
+# OS
+.DS_Store
